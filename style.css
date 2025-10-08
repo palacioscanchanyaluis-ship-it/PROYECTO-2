@@ -1,0 +1,165 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Roboto', sans-serif;
+      line-height: 1.6;
+      background-color: lightgray;
+      color: black;
+    }
+
+ 
+    header {
+      background: linear-gradient(90deg, navy, royalblue);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+  
+    nav {
+      background-color: navy;
+      margin: 25px 0;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px;
+    }
+
+    nav a {
+      position: relative;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 8px 25px;
+      padding-bottom: 5px;
+      transition: color 0.3s ease;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      left: 0;
+      bottom: 0;
+      background-color: deepskyblue;
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover {
+      color: deepskyblue;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+
+    #contenedor {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+
+    section,
+    aside {
+      background-color: white;
+      padding: 25px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    section h2,
+    aside h2 {
+      color: navy;
+      margin-bottom: 15px;
+      border-bottom: 3px solid royalblue;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    article {
+      margin-bottom: 25px;
+    }
+
+    article h3 {
+      color: royalblue;
+      margin-bottom: 8px;
+    }
+
+    article p {
+      margin-bottom: 10px;
+      text-align: justify;
+    }
+
+
+    .imagen-unificada {
+      width: 350px;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    }
+
+ 
+    .imagenes-ia {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    ol,
+    ul {
+      margin: 10px 0 10px 30px;
+    }
+
+ 
+    aside ul {
+      list-style-type: disc;
+    }
+
+    aside a {
+      color: royalblue;
+      text-decoration: none;
+    }
+
+    aside a:hover {
+      text-decoration: underline;
+    }
+
+ 
+    footer {
+      background: navy;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.25);
+    }
